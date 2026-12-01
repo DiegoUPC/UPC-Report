@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>UPC Monthly Report</title>
+  <title>UPC Monthly Report — November 2026</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
   <style>
@@ -63,10 +63,10 @@
           <span class="inline-block w-2.5 h-2.5 rounded-full bg-blue-600 animate-pulse"></span>
           <span class="text-xs font-semibold uppercase tracking-widest text-blue-600">Parts Operation</span>
         </div>
-        <h1 class="text-2xl font-bold text-slate-900 tracking-tight mt-0.5">UPC Monthly Report — October 2026</h1>
+        <h1 class="text-2xl font-bold text-slate-900 tracking-tight mt-0.5">UPC Monthly Report — November 2026</h1>
       </div>
       <div class="flex flex-wrap items-center gap-3 text-xs">
-        <a href="#section-receipts" class="px-3.5 py-2 rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-700 border border-slate-200 font-semibold transition">1. Material Receipts (Ingresos)</a>
+        <a href="#section-receipts" class="px-3.5 py-2 rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-700 border border-slate-200 font-semibold transition">1. Spare Parts Receipts</a>
         <a href="#section-abnormal" class="px-3.5 py-2 rounded-lg bg-indigo-50 hover:bg-indigo-100 text-indigo-700 border border-indigo-200 font-semibold transition">2. Abnormal &amp; CD Bill</a>
         <a href="#section-pending" class="px-3.5 py-2 rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-700 border border-slate-200 font-semibold transition">3. Pending &amp; IW GR</a>
       </div>
@@ -83,30 +83,30 @@
       <div class="border-b border-slate-200 pb-4">
         <span class="text-xs font-semibold uppercase tracking-wider text-emerald-600">Section 01</span>
         <h2 class="text-xl font-bold text-slate-900">Spare Parts Receipts &amp; YoY Comparison</h2>
-        <p class="text-sm text-slate-500">Breakdown by Family (MX, NPC, DTV) and YoY Comparison 25.10 and 26.10.</p>
+        <p class="text-sm text-slate-500">Breakdown by Family and YoY Comparison 25.11 and 26.11.</p>
       </div>
 
       <!-- Summary KPI Cards for Section 1 -->
       <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
         <div class="card p-4">
-          <p class="text-xs text-slate-500 font-semibold uppercase">Total Receipts (26.10)</p>
-          <p class="text-2xl font-bold text-slate-900 mt-1">1,574</p>
-          <p class="text-xs text-slate-500 mt-1">25.10 Total: 2,119 (-25.72%)</p>
+          <p class="text-xs text-slate-500 font-semibold uppercase">Total Receipts (26.11)</p>
+          <p class="text-2xl font-bold text-slate-900 mt-1">1,133</p>
+          <p class="text-xs text-slate-500 mt-1">25.11 Total: 1,570 (-27.83%)</p>
         </div>
         <div class="card p-4">
-          <p class="text-xs text-slate-500 font-semibold uppercase">MX Receipts (26.10)</p>
-          <p class="text-2xl font-bold text-blue-600 mt-1">1,421</p>
-          <p class="text-xs text-amber-600 font-medium mt-1">25.10: 2,030 (-30.00%)</p>
+          <p class="text-xs text-slate-500 font-semibold uppercase">MX Receipts (26.11)</p>
+          <p class="text-2xl font-bold text-blue-600 mt-1">1,057</p>
+          <p class="text-xs text-amber-600 font-medium mt-1">25.11: 1,486 (-28.87%)</p>
         </div>
         <div class="card p-4">
-          <p class="text-xs text-slate-500 font-semibold uppercase">NPC Receipts (26.10)</p>
-          <p class="text-2xl font-bold text-purple-600 mt-1">23</p>
-          <p class="text-xs text-amber-600 font-medium mt-1">25.10: 28 (-17.86%)</p>
+          <p class="text-xs text-slate-500 font-semibold uppercase">NPC Receipts (26.11)</p>
+          <p class="text-2xl font-bold text-purple-600 mt-1">12</p>
+          <p class="text-xs text-amber-600 font-medium mt-1">25.11: 21 (-42.86%)</p>
         </div>
         <div class="card p-4">
-          <p class="text-xs text-slate-500 font-semibold uppercase">DTV Receipts (26.10)</p>
-          <p class="text-2xl font-bold text-emerald-600 mt-1">130</p>
-          <p class="text-xs text-emerald-600 font-medium mt-1">25.10: 61 (+113.11%)</p>
+          <p class="text-xs text-slate-500 font-semibold uppercase">DTV Receipts (26.11)</p>
+          <p class="text-2xl font-bold text-emerald-600 mt-1">64</p>
+          <p class="text-xs text-emerald-600 font-medium mt-1">25.11: 63 (+1.59%)</p>
         </div>
       </div>
 
@@ -117,20 +117,20 @@
           <div>
             <div class="flex items-center justify-between mb-1">
               <h3 class="text-sm font-semibold text-slate-900">MX Breakdown</h3>
-              <span class="text-xs font-bold text-blue-600">Total: 1,421</span>
+              <span class="text-xs font-bold text-blue-600">Total: 1,057</span>
             </div>
-            <p class="text-xs text-slate-500 mb-4">Battery (45.4%) &amp; OCTA (33.4%) lead MX volume</p>
+            <p class="text-xs text-slate-500 mb-4">Battery (60.0%) &amp; OCTA (18.1%) lead MX volume</p>
             <div class="h-60">
               <canvas id="chartMxReceipts"></canvas>
             </div>
           </div>
           <div class="mt-4 pt-3 border-t border-slate-100 grid grid-cols-3 gap-2 text-[11px] text-slate-600">
-            <div>BATTERY: <strong class="text-slate-900">645</strong></div>
-            <div>OCTA: <strong class="text-slate-900">474</strong></div>
-            <div>OTROS MX: <strong class="text-slate-900">143</strong></div>
-            <div>MOBILE PBA: <strong class="text-slate-900">90</strong></div>
-            <div>CAMARA: <strong class="text-slate-900">59</strong></div>
-            <div>Manos libres: <strong class="text-slate-900">10</strong></div>
+            <div>BATTERY: <strong class="text-slate-900">634</strong></div>
+            <div>OCTA: <strong class="text-slate-900">191</strong></div>
+            <div>OTROS MX: <strong class="text-slate-900">79</strong></div>
+            <div>MOBILE PBA: <strong class="text-slate-900">74</strong></div>
+            <div>CAMARA: <strong class="text-slate-900">51</strong></div>
+            <div>Manos libres: <strong class="text-slate-900">28</strong></div>
           </div>
         </div>
 
@@ -139,19 +139,20 @@
           <div>
             <div class="flex items-center justify-between mb-1">
               <h3 class="text-sm font-semibold text-slate-900">NPC Breakdown</h3>
-              <span class="text-xs font-bold text-purple-600">Total: 23</span>
+              <span class="text-xs font-bold text-purple-600">Total: 12</span>
             </div>
-            <p class="text-xs text-slate-500 mb-4">Distribution across 5 NPC component groups</p>
+            <p class="text-xs text-slate-500 mb-4">Distribution across 6 NPC component groups</p>
             <div class="h-60">
               <canvas id="chartNpcReceipts"></canvas>
             </div>
           </div>
           <div class="mt-4 pt-3 border-t border-slate-100 grid grid-cols-3 gap-2 text-[11px] text-slate-600">
-            <div>NPC LCD: <strong class="text-slate-900">6</strong></div>
-            <div>NPC BATTERY: <strong class="text-slate-900">6</strong></div>
-            <div>NPC BOARD: <strong class="text-slate-900">5</strong></div>
-            <div>NPC OTHER: <strong class="text-slate-900">5</strong></div>
-            <div>OTROS NPC: <strong class="text-slate-900">1</strong></div>
+            <div>NPC BOARD: <strong class="text-slate-900">4</strong></div>
+            <div>NPC LCD: <strong class="text-slate-900">3</strong></div>
+            <div>NPC OTHER: <strong class="text-slate-900">2</strong></div>
+            <div>NPC BATTERY: <strong class="text-slate-900">1</strong></div>
+            <div>NPC CASE: <strong class="text-slate-900">1</strong></div>
+            <div>NPC HHD: <strong class="text-slate-900">1</strong></div>
           </div>
         </div>
 
@@ -160,27 +161,26 @@
           <div>
             <div class="flex items-center justify-between mb-1">
               <h3 class="text-sm font-semibold text-slate-900">DTV Breakdown</h3>
-              <span class="text-xs font-bold text-emerald-600">Total: 130</span>
+              <span class="text-xs font-bold text-emerald-600">Total: 64</span>
             </div>
-            <p class="text-xs text-slate-500 mb-4">OPEN CELL represents 76.15% of DTV volume</p>
+            <p class="text-xs text-slate-500 mb-4">OPEN CELL represents 71.88% of DTV volume</p>
             <div class="h-60">
               <canvas id="chartTvReceipts"></canvas>
             </div>
           </div>
-          <div class="mt-4 pt-3 border-t border-slate-100 grid grid-cols-3 gap-2 text-[11px] text-slate-600">
-            <div>OPEN CELL: <strong class="text-slate-900">99</strong></div>
-            <div>PANEL: <strong class="text-slate-900">28</strong></div>
-            <div>Control Remoto: <strong class="text-slate-900">3</strong></div>
+          <div class="mt-4 pt-3 border-t border-slate-100 grid grid-cols-2 gap-2 text-[11px] text-slate-600">
+            <div>OPEN CELL: <strong class="text-slate-900">46</strong></div>
+            <div>PANEL: <strong class="text-slate-900">18</strong></div>
           </div>
         </div>
       </div>
 
-      <!-- Separated Period Comparison Charts (25.10 vs 26.10) -->
+      <!-- Separated Period Comparison Charts (25.11 vs 26.11) -->
       <div class="space-y-4">
         <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2">
           <div>
-            <h3 class="text-base font-bold text-slate-900">YOY comparison: 25.10 vs. 26.10</h3>
-            <p class="text-xs text-slate-500">Individual executive comparison by product family (<code class="text-emerald-600 font-semibold">MX</code>, <code class="text-emerald-600 font-semibold">NPC</code>, and <code class="text-emerald-600 font-semibold">DTV</code>)</p>
+            <h3 class="text-base font-bold text-slate-900">YOY comparison: 25.11 vs. 26.11</h3>
+            <p class="text-xs text-slate-500">Individual comparison by family (<code class="text-emerald-600 font-semibold">MX</code>, <code class="text-emerald-600 font-semibold">NPC</code>, and <code class="text-emerald-600 font-semibold">DTV</code>)</p>
           </div>
         </div>
 
@@ -189,10 +189,10 @@
           <div class="card p-5 flex flex-col justify-between">
             <div>
               <div class="flex items-center justify-between mb-1">
-                <h4 class="text-sm font-semibold text-slate-900">MX: 25.10 vs. 26.10</h4>
-                <span class="text-xs font-semibold px-2 py-0.5 rounded bg-amber-50 text-amber-700 border border-amber-200">-30.00% (-609)</span>
+                <h4 class="text-sm font-semibold text-slate-900">MX: 25.11 vs. 26.11</h4>
+                <span class="text-xs font-semibold px-2 py-0.5 rounded bg-amber-50 text-amber-700 border border-amber-200">-28.87% (-429)</span>
               </div>
-              <p class="text-xs text-slate-500 mb-4">25.10: 2,030 units • 26.10: 1,421 units</p>
+              <p class="text-xs text-slate-500 mb-4">25.11: 1,486 units • 26.11: 1,057 units</p>
               <div class="h-56">
                 <canvas id="chartPeriodMx"></canvas>
               </div>
@@ -203,10 +203,10 @@
           <div class="card p-5 flex flex-col justify-between">
             <div>
               <div class="flex items-center justify-between mb-1">
-                <h4 class="text-sm font-semibold text-slate-900">NPC: 25.10 vs. 26.10</h4>
-                <span class="text-xs font-semibold px-2 py-0.5 rounded bg-amber-50 text-amber-700 border border-amber-200">-17.86% (-5)</span>
+                <h4 class="text-sm font-semibold text-slate-900">NPC: 25.11 vs. 26.11</h4>
+                <span class="text-xs font-semibold px-2 py-0.5 rounded bg-amber-50 text-amber-700 border border-amber-200">-42.86% (-9)</span>
               </div>
-              <p class="text-xs text-slate-500 mb-4">25.10: 28 units • 26.10: 23 units</p>
+              <p class="text-xs text-slate-500 mb-4">25.11: 21 units • 26.11: 12 units</p>
               <div class="h-56">
                 <canvas id="chartPeriodNpc"></canvas>
               </div>
@@ -217,10 +217,10 @@
           <div class="card p-5 flex flex-col justify-between">
             <div>
               <div class="flex items-center justify-between mb-1">
-                <h4 class="text-sm font-semibold text-slate-900">DTV: 25.10 vs. 26.10</h4>
-                <span class="text-xs font-semibold px-2 py-0.5 rounded bg-emerald-50 text-emerald-700 border border-emerald-200">+113.11% (+69)</span>
+                <h4 class="text-sm font-semibold text-slate-900">DTV: 25.11 vs. 26.11</h4>
+                <span class="text-xs font-semibold px-2 py-0.5 rounded bg-emerald-50 text-emerald-700 border border-emerald-200">+1.59% (+1)</span>
               </div>
-              <p class="text-xs text-slate-500 mb-4">25.10: 61 units • 26.10: 130 units</p>
+              <p class="text-xs text-slate-500 mb-4">25.11: 63 units • 26.11: 64 units</p>
               <div class="h-56">
                 <canvas id="chartPeriodDtv"></canvas>
               </div>
@@ -233,38 +233,38 @@
           <table class="w-full text-left text-xs border border-slate-200 rounded-lg overflow-hidden">
             <thead class="bg-slate-50 text-slate-600 border-b border-slate-200">
               <tr>
-                <th class="py-2.5 px-3 font-semibold">Category Group</th>
-                <th class="py-2.5 px-3 font-semibold text-right">25.10</th>
-                <th class="py-2.5 px-3 font-semibold text-right">26.10</th>
-                <th class="py-2.5 px-3 font-semibold text-right">Delta (Units &amp; %)</th>
+                <th class="py-2.5 px-3 font-semibold">Family Group</th>
+                <th class="py-2.5 px-3 font-semibold text-right">25.11</th>
+                <th class="py-2.5 px-3 font-semibold text-right">26.11</th>
+                <th class="py-2.5 px-3 font-semibold text-right">Units &amp; %</th>
               </tr>
             </thead>
             <tbody class="divide-y divide-slate-100 text-slate-700">
               <tr class="hover:bg-slate-50/70">
                 <td class="py-2.5 px-3 font-medium text-slate-900">MX</td>
-                <td class="py-2.5 px-3 text-right">2,030</td>
-                <td class="py-2.5 px-3 text-right font-semibold text-slate-900">1,421</td>
-                <td class="py-2.5 px-3 text-right text-amber-600 font-semibold">-609 (-30.00%)</td>
+                <td class="py-2.5 px-3 text-right">1,486</td>
+                <td class="py-2.5 px-3 text-right font-semibold text-slate-900">1,057</td>
+                <td class="py-2.5 px-3 text-right text-amber-600 font-semibold">-429 (-28.87%)</td>
               </tr>
               <tr class="hover:bg-slate-50/70">
                 <td class="py-2.5 px-3 font-medium text-slate-900">NPC</td>
-                <td class="py-2.5 px-3 text-right">28</td>
-                <td class="py-2.5 px-3 text-right font-semibold text-slate-900">23</td>
-                <td class="py-2.5 px-3 text-right text-amber-600 font-semibold">-5 (-17.86%)</td>
+                <td class="py-2.5 px-3 text-right">21</td>
+                <td class="py-2.5 px-3 text-right font-semibold text-slate-900">12</td>
+                <td class="py-2.5 px-3 text-right text-amber-600 font-semibold">-9 (-42.86%)</td>
               </tr>
               <tr class="hover:bg-slate-50/70">
                 <td class="py-2.5 px-3 font-medium text-slate-900">DTV</td>
-                <td class="py-2.5 px-3 text-right">61</td>
-                <td class="py-2.5 px-3 text-right font-semibold text-slate-900">130</td>
-                <td class="py-2.5 px-3 text-right text-emerald-600 font-semibold">+69 (+113.11%)</td>
+                <td class="py-2.5 px-3 text-right">63</td>
+                <td class="py-2.5 px-3 text-right font-semibold text-slate-900">64</td>
+                <td class="py-2.5 px-3 text-right text-emerald-600 font-semibold">+1 (+1.59%)</td>
               </tr>
             </tbody>
             <tfoot class="bg-slate-50 font-semibold text-slate-900 border-t border-slate-200">
               <tr>
                 <td class="py-2.5 px-3">Combined Total</td>
-                <td class="py-2.5 px-3 text-right">2,119</td>
-                <td class="py-2.5 px-3 text-right">1,574</td>
-                <td class="py-2.5 px-3 text-right text-amber-600">-545 (-25.72%)</td>
+                <td class="py-2.5 px-3 text-right">1,570</td>
+                <td class="py-2.5 px-3 text-right">1,133</td>
+                <td class="py-2.5 px-3 text-right text-amber-600">-437 (-27.83%)</td>
               </tr>
             </tfoot>
           </table>
@@ -273,7 +273,7 @@
     </section>
 
     <!-- =====================================================================
-         SECTION 2: ABNORMAL & CD BILL STATUS (CLP / USD FILTER)
+         SECTION 2: ABNORMAL & CD BILL STATUS (NOVEMBER 0 CASES + YTD BY SERVICE)
     ====================================================================== -->
     <section id="section-abnormal" class="space-y-6">
       <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-4 border-b border-indigo-100 pb-4">
@@ -281,17 +281,17 @@
           <span class="text-xs font-semibold uppercase tracking-wider text-indigo-600">Section 02</span>
           <h2 class="text-xl font-bold text-slate-900">Abnormal Cases &amp; CD Bill Financial Value</h2>
           <p class="text-sm text-slate-500">
-           Abnormal cases by CD Bill status, defect type, part number, and value.
+            Monthly CD Bill status and YTD abnormal tracking by service.
           </p>
         </div>
 
-        <!-- Dedicated Small Exchange Rate Box + Currency Filter -->
+        <!-- Monthly Status Pill + Currency Filter -->
         <div class="flex flex-wrap items-center gap-3 self-start lg:self-auto">
-          <div class="px-3.5 py-2 rounded-xl bg-teal-50/80 border border-teal-200 shadow-sm flex items-center gap-2.5">
-            <span class="w-2 h-2 rounded-full bg-teal-600"></span>
+          <div class="px-3.5 py-2 rounded-xl bg-emerald-50/80 border border-emerald-200 shadow-sm flex items-center gap-2.5">
+            <span class="w-2 h-2 rounded-full bg-emerald-600"></span>
             <div class="leading-tight">
-              <p class="text-[10px] font-semibold uppercase tracking-wider text-teal-800">USD Exchange Rate (30/10)</p>
-              <p class="text-xs font-bold text-slate-900">1 USD = 993.22 CLP</p>
+              <p class="text-[10px] font-semibold uppercase tracking-wider text-emerald-800">November Status</p>
+              <p class="text-xs font-bold text-slate-900">No CD Bill Generated</p>
             </div>
           </div>
 
@@ -306,85 +306,142 @@
         </div>
       </div>
 
-      <!-- KPI Cards for Section 2 (Distinct Indigo / Cyan / Violet Financial Palette) -->
+      <!-- KPI Cards for Section 2 (November = 0 CD Bills) -->
       <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
         <div class="card p-4 border-indigo-200 bg-gradient-to-b from-indigo-50/50 to-white">
-          <p class="text-xs text-indigo-900 font-semibold uppercase">Total Abnormal Amount</p>
-          <p id="kpi-abn-total" class="text-2xl font-bold text-indigo-700 mt-1">$495,242 CLP</p>
-          <p id="kpi-abn-total-sub" class="text-xs text-slate-500 mt-1">Equivalent: $498.62 USD</p>
+          <p class="text-xs text-indigo-900 font-semibold uppercase">Total Abnormal Amount (Nov)</p>
+          <p id="kpi-abn-total" class="text-2xl font-bold text-indigo-700 mt-1">$0 CLP</p>
+          <p id="kpi-abn-total-sub" class="text-xs text-slate-500 mt-1">Equivalent: $0.00 USD</p>
         </div>
         <div class="card p-4 border-cyan-200">
-          <p class="text-xs text-slate-500 font-semibold uppercase">Status 10</p>
-          <p id="kpi-abn-s10" class="text-2xl font-bold text-cyan-600 mt-1">$161,995 CLP</p>
-          <p class="text-xs text-slate-500 mt-1">1 Case [IW]MISMATCH</p>
+          <p class="text-xs text-slate-500 font-semibold uppercase">Status 10 (Nov)</p>
+          <p id="kpi-abn-s10" class="text-2xl font-bold text-cyan-600 mt-1">$0 CLP</p>
+          <p class="text-xs text-slate-500 mt-1">0 Cases</p>
         </div>
         <div class="card p-4 border-violet-200">
-          <p class="text-xs text-slate-500 font-semibold uppercase">Status 95</p>
-          <p id="kpi-abn-s95" class="text-2xl font-bold text-violet-700 mt-1">$333,247 CLP</p>
-          <p class="text-xs text-slate-500 mt-1">1 Case [IW]BROKEN</p>
+          <p class="text-xs text-slate-500 font-semibold uppercase">Status 95 (Nov)</p>
+          <p id="kpi-abn-s95" class="text-2xl font-bold text-violet-700 mt-1">$0 CLP</p>
+          <p class="text-xs text-slate-500 mt-1">0 Cases</p>
         </div>
         <div class="card p-4 border-teal-200">
-          <p class="text-xs text-slate-500 font-semibold uppercase">Total October Cases</p>
-          <p class="text-2xl font-bold text-teal-600 mt-1">2 Cases</p>
-          <p class="text-xs text-slate-500 mt-1">1 Status 10 • 1 Status 95</p>
+          <p class="text-xs text-slate-500 font-semibold uppercase">Total November Cases</p>
+          <p class="text-2xl font-bold text-teal-600 mt-1">0 Cases</p>
+          <p class="text-xs text-emerald-600 font-medium mt-1">No CD bill generated in November</p>
         </div>
       </div>
 
-      <!-- Charts & Details Row for Abnormal -->
-      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
-        <!-- Valuation by Family & CD Bill Status Chart -->
-        <div class="card p-5 lg:col-span-6 border-indigo-100">
-          <div class="flex items-center justify-between mb-1">
-            <h3 class="text-sm font-semibold text-slate-900">Abnormal Financial Valuation by Family &amp; Status</h3>
-            <span id="badge-currency" class="text-[11px] font-semibold px-2.5 py-0.5 rounded-full bg-indigo-50 text-indigo-700 border border-indigo-200">Currency: CLP</span>
+      <!-- November Notice & Status Definitions -->
+      <div class="card p-5 border-indigo-100 space-y-4">
+        <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3 bg-emerald-50/60 border border-emerald-200 rounded-xl p-4">
+          <div class="flex items-start gap-3">
+            <span class="inline-flex items-center justify-center w-8 h-8 rounded-lg bg-emerald-100 text-emerald-700 font-bold text-sm shrink-0">0</span>
+            <div>
+              <h3 class="text-sm font-bold text-slate-900">No CD Bill Generated in November</h3>
+            </div>
           </div>
-          <p class="text-xs text-slate-500 mb-4">Comparison between Status 10 and Status 95</p>
+          <span id="badge-currency" class="text-[11px] font-semibold px-2.5 py-1 rounded-full bg-indigo-50 text-indigo-700 border border-indigo-200 self-start sm:self-center">Currency: CLP</span>
+        </div>
+
+        <!-- Status Legend / Notes from Sheet -->
+        <div class="bg-indigo-50/40 border border-indigo-100 rounded-xl p-4 space-y-2">
+          <p class="text-xs font-semibold uppercase tracking-wider text-indigo-900">Status Definitions</p>
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-2 text-xs text-slate-700">
+            <div class="flex items-center gap-2">
+              <span class="w-2 h-2 rounded-full bg-cyan-500 shrink-0"></span>
+              <span><strong>Status 10:</strong> Case under review.</span>
+            </div>
+            <div class="flex items-center gap-2">
+              <span class="w-2 h-2 rounded-full bg-indigo-500 shrink-0"></span>
+              <span><strong>Status 20:</strong> Case charged to the service.</span>
+            </div>
+            <div class="flex items-center gap-2">
+              <span class="w-2 h-2 rounded-full bg-violet-600 shrink-0"></span>
+              <span><strong>Status 95:</strong> Case rejected.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- YTD Abnormals by Service: Top 5 Chart + Filters + Clean Ordered Table -->
+      <div class="space-y-6 pt-2">
+        <div>
+          <h3 class="text-base font-bold text-slate-900">Abnormals by Service (YTD Jan–Nov)</h3>
+        </div>
+
+        <!-- Top 5 Services Chart -->
+        <div class="card p-5 border-indigo-100">
+          <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 mb-1">
+            <h4 class="text-sm font-semibold text-slate-900">Top 5 Services with Most Abnormals (Jan–Nov)</h4>
+          </div>
           <div class="h-64">
-            <canvas id="chartAbnormalPrice"></canvas>
+            <canvas id="chartTop5AbnormalServices"></canvas>
           </div>
         </div>
 
-        <!-- Tables & Official Remarks -->
-        <div class="card p-5 lg:col-span-6 border-indigo-100 flex flex-col justify-between space-y-4">
-          <div>
-            <h3 class="text-sm font-semibold text-slate-900 mb-1">Abnormal Case Breakdown &amp; Part Reference</h3>
-            <p class="text-xs text-slate-500 mb-3">Defect classification Abnormal</p>
+        <!-- Filter & View Mode Bar placed below Top 5 Chart and above the Ordered Table -->
+        <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-3">
+          <div class="flex flex-wrap items-center gap-2.5">
+            <!-- Status Filter -->
+            <div class="inline-flex items-center bg-indigo-50/70 p-1 rounded-xl border border-indigo-200">
+              <button onclick="setAbnormalServiceStatus('ALL')" id="btn-abn-status-ALL" class="filter-btn-sec2 active px-3.5 py-1.5 rounded-lg text-xs font-semibold text-indigo-900">
+                All Status
+              </button>
+              <button onclick="setAbnormalServiceStatus(10)" id="btn-abn-status-10" class="filter-btn-sec2 px-3.5 py-1.5 rounded-lg text-xs font-semibold text-indigo-900">
+                Status 10
+              </button>
+              <button onclick="setAbnormalServiceStatus(20)" id="btn-abn-status-20" class="filter-btn-sec2 px-3.5 py-1.5 rounded-lg text-xs font-semibold text-indigo-900">
+                Status 20
+              </button>
+              <button onclick="setAbnormalServiceStatus(95)" id="btn-abn-status-95" class="filter-btn-sec2 px-3.5 py-1.5 rounded-lg text-xs font-semibold text-indigo-900">
+                Status 95
+              </button>
+            </div>
 
-            <div class="overflow-x-auto">
-              <table class="w-full text-left text-xs border border-indigo-100 rounded-lg overflow-hidden">
-                <thead class="bg-indigo-50/80 text-indigo-950 border-b border-indigo-200">
-                  <tr>
-                    <th class="py-2.5 px-3 font-semibold">Family</th>
-                    <th class="py-2.5 px-3 font-semibold">Part Number</th>
-                    <th class="py-2.5 px-3 font-semibold">CD Bill Status</th>
-                    <th class="py-2.5 px-3 font-semibold">Defect Classification</th>
-                    <th class="py-2.5 px-3 font-semibold text-right">Qty</th>
-                    <th id="th-abn-amount" class="py-2.5 px-3 font-semibold text-right">Amount (CLP)</th>
-                  </tr>
-                </thead>
-                <tbody id="table-abnormal-body" class="divide-y divide-slate-100 text-slate-700"></tbody>
-                <tfoot id="table-abnormal-foot" class="bg-indigo-50/60 font-semibold text-slate-900 border-t border-indigo-200"></tfoot>
-              </table>
+            <!-- Table Layout Mode Toggle -->
+            <div class="inline-flex items-center bg-slate-100 p-1 rounded-xl border border-slate-200">
+              <button onclick="setAbnormalTableView('grouped')" id="btn-abn-view-grouped" class="filter-btn-sec2 active px-3 py-1.5 rounded-lg text-xs font-semibold text-slate-700">
+                Grouped by Service
+              </button>
+              <button onclick="setAbnormalTableView('flat')" id="btn-abn-view-flat" class="filter-btn-sec2 px-3 py-1.5 rounded-lg text-xs font-semibold text-slate-700">
+                Detailed List
+              </button>
             </div>
           </div>
 
-          <!-- Status Legend / Notes from Sheet -->
-          <div class="bg-indigo-50/40 border border-indigo-100 rounded-xl p-4 space-y-2">
-            <p class="text-xs font-semibold uppercase tracking-wider text-indigo-900">Status Definitions</p>
-            <div class="grid grid-cols-1 sm:grid-cols-3 gap-2 text-xs text-slate-700">
-              <div class="flex items-center gap-2">
-                <span class="w-2 h-2 rounded-full bg-cyan-500 shrink-0"></span>
-                <span><strong>Status 10:</strong> Case under review.</span>
-              </div>
-              <div class="flex items-center gap-2">
-                <span class="w-2 h-2 rounded-full bg-indigo-500 shrink-0"></span>
-                <span><strong>Status 20:</strong> Case charged to the service.</span>
-              </div>
-              <div class="flex items-center gap-2">
-                <span class="w-2 h-2 rounded-full bg-violet-600 shrink-0"></span>
-                <span><strong>Status 95:</strong> Case was rejected.</span>
-              </div>
+          <input
+            type="text"
+            id="abnormal-service-search"
+            oninput="renderAbnormalServiceTable()"
+            placeholder="Filter by service, family, part, or defect..."
+            class="bg-indigo-50/40 border border-indigo-200 rounded-lg px-3 py-1.5 text-xs text-slate-800 placeholder-slate-400 focus:outline-none focus:border-indigo-500 focus:bg-white lg:w-80"
+          />
+        </div>
+
+        <!-- Clean Ordered Table Card (No Horizontal Scroll Required) -->
+        <div class="card p-5 border-indigo-100">
+          <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 mb-4">
+            <div>
+              <h4 id="abn-table-title" class="text-sm font-semibold text-slate-900">Abnormals Summary by Service </h4>
+              <p id="abn-table-subtitle" class="text-xs text-slate-500">Ordered by total abnormal cases — expand a service row to view its exact Status, Family, Part Number, and Defect Classification</p>
             </div>
+            <div class="flex items-center gap-2 self-start sm:self-auto">
+              <button
+                id="btn-toggle-expand-all"
+                onclick="toggleExpandAllServices()"
+                class="px-3 py-1 rounded-lg text-[11px] font-semibold bg-slate-100 hover:bg-slate-200 text-slate-700 border border-slate-200 transition"
+              >
+                Expand All
+              </button>
+              <span id="badge-abn-table-count" class="text-[11px] font-semibold px-2.5 py-1 rounded-full bg-indigo-50 text-indigo-700 border border-indigo-200">31 Cases • 11 Services</span>
+            </div>
+          </div>
+
+          <div class="overflow-x-auto custom-scrollbar border border-indigo-100 rounded-xl">
+            <table class="w-full text-left text-xs border-collapse">
+              <thead id="table-abn-service-head"></thead>
+              <tbody id="table-abn-service-body" class="divide-y divide-slate-100 text-slate-700"></tbody>
+              <tfoot id="table-abn-service-foot"></tfoot>
+            </table>
           </div>
         </div>
       </div>
@@ -399,7 +456,7 @@
         <div>
           <span class="text-xs font-semibold uppercase tracking-wider text-blue-600">Section 03</span>
           <h2 class="text-xl font-bold text-slate-900">Pending &amp; Goods Receipt (GR) in IW</h2>
-          <p class="text-sm text-slate-500">ASC pending return balances (202609 &amp; 202610) and monthly IW Goods Receipt tracking.</p>
+          <p class="text-sm text-slate-500">ASC pending return balances (202610 &amp; 202611) and monthly IW Goods Receipt tracking.</p>
         </div>
 
         <!-- Country Filter (All / Chile / Bolivia) -->
@@ -420,28 +477,28 @@
       <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4">
         <div class="card p-4">
           <p class="text-xs text-slate-500 font-semibold uppercase">ASC Pending Total</p>
-          <p id="kpi-asc-total" class="text-2xl font-bold text-slate-900 mt-1">222</p>
-          <p id="kpi-asc-sub" class="text-xs text-slate-500 mt-1">31 Active ASCs (Chile + Bolivia)</p>
-        </div>
-        <div class="card p-4">
-          <p class="text-xs text-slate-500 font-semibold uppercase">Pending 202609</p>
-          <p id="kpi-asc-202609" class="text-2xl font-bold text-amber-500 mt-1">8</p>
-          <p id="kpi-asc-202609-sub" class="text-xs text-slate-500 mt-1">2.08% IW Pending (Sept)</p>
+          <p id="kpi-asc-total" class="text-2xl font-bold text-slate-900 mt-1">167</p>
+          <p id="kpi-asc-sub" class="text-xs text-slate-500 mt-1">29 Active ASCs (Chile + Bolivia)</p>
         </div>
         <div class="card p-4">
           <p class="text-xs text-slate-500 font-semibold uppercase">Pending 202610</p>
-          <p id="kpi-asc-202610" class="text-2xl font-bold text-blue-600 mt-1">214</p>
-          <p id="kpi-asc-202610-sub" class="text-xs text-slate-500 mt-1">45.44% IW Pending (Oct)</p>
+          <p id="kpi-asc-202610" class="text-2xl font-bold text-amber-500 mt-1">5</p>
+          <p id="kpi-asc-202610-sub" class="text-xs text-slate-500 mt-1">1.06% IW Pending (Oct)</p>
         </div>
         <div class="card p-4">
-          <p class="text-xs text-slate-500 font-semibold uppercase">Oct IW GR Done</p>
-          <p id="kpi-oct-gr" class="text-2xl font-bold text-emerald-600 mt-1">257</p>
-          <p id="kpi-oct-gr-rate" class="text-xs text-emerald-600 font-medium mt-1">54.56% GR Rate (Oct)</p>
+          <p class="text-xs text-slate-500 font-semibold uppercase">Pending 202611</p>
+          <p id="kpi-asc-202611" class="text-2xl font-bold text-blue-600 mt-1">162</p>
+          <p id="kpi-asc-202611-sub" class="text-xs text-slate-500 mt-1">43.90% IW Pending (Nov)</p>
         </div>
         <div class="card p-4">
-          <p class="text-xs text-slate-500 font-semibold uppercase">Oct IW Pending</p>
-          <p id="kpi-oct-iw-pending" class="text-2xl font-bold text-rose-500 mt-1">214</p>
-          <p id="kpi-oct-iw-total" class="text-xs text-slate-500 mt-1">Out of 471 Total Oct IW</p>
+          <p class="text-xs text-slate-500 font-semibold uppercase">Nov IW GR Done</p>
+          <p id="kpi-nov-gr" class="text-2xl font-bold text-emerald-600 mt-1">207</p>
+          <p id="kpi-nov-gr-rate" class="text-xs text-emerald-600 font-medium mt-1">56.10% GR Rate (Nov)</p>
+        </div>
+        <div class="card p-4">
+          <p class="text-xs text-slate-500 font-semibold uppercase">Nov IW Pending</p>
+          <p id="kpi-nov-iw-pending" class="text-2xl font-bold text-rose-500 mt-1">162</p>
+          <p id="kpi-nov-iw-total" class="text-xs text-slate-500 mt-1">Out of 369 Total Nov IW</p>
         </div>
       </div>
 
@@ -454,7 +511,6 @@
               <h3 class="text-sm font-semibold text-slate-900">Monthly Pending vs. GR Done in IW</h3>
               <span id="badge-country-iw" class="text-[11px] font-semibold px-2.5 py-0.5 rounded-full bg-blue-50 text-blue-700 border border-blue-200">All (Chile + Bolivia)</span>
             </div>
-            <p class="text-xs text-slate-500 mb-4">August (Closed), September (In Process), October (In Process)</p>
             <div class="h-64">
               <canvas id="chartIwMonthly"></canvas>
             </div>
@@ -465,7 +521,7 @@
             <table class="w-full text-left text-xs">
               <thead>
                 <tr class="text-slate-500 border-b border-slate-200">
-                  <th class="pb-2 font-semibold">Month</th>
+                  <th class="pb-2 font-semibold">Fiscal Month</th>
                   <th class="pb-2 font-semibold text-right">Pending</th>
                   <th class="pb-2 font-semibold text-right">GR Done</th>
                   <th class="pb-2 font-semibold text-right">Total</th>
@@ -482,8 +538,8 @@
         <!-- ASC Pending Breakdown Chart (Top 10) -->
         <div class="card p-5 lg:col-span-7 flex flex-col">
           <div class="flex items-center justify-between mb-1">
-            <h3 class="text-sm font-semibold text-slate-900">Pending Units by ASC (202609 vs. 202610) — Top 10</h3>
-            <span id="asc-count-badge" class="text-[11px] font-semibold px-2.5 py-0.5 rounded-full bg-slate-100 text-slate-700 border border-slate-200">Top 10 of 31 ASCs</span>
+            <h3 class="text-sm font-semibold text-slate-900">Pending Units by ASC (202610 vs. 202611)</h3>
+            <span id="asc-count-badge" class="text-[11px] font-semibold px-2.5 py-0.5 rounded-full bg-slate-100 text-slate-700 border border-slate-200">Top 10 of 29 ASCs</span>
           </div>
           <p class="text-xs text-slate-500 mb-4">Top 10 ASCs with the highest pending units</p>
           <div class="h-96">
@@ -512,8 +568,8 @@
               <tr>
                 <th class="py-2.5 px-3 font-semibold">ASC Name</th>
                 <th class="py-2.5 px-3 font-semibold">Country</th>
-                <th class="py-2.5 px-3 font-semibold text-right">202609</th>
                 <th class="py-2.5 px-3 font-semibold text-right">202610</th>
+                <th class="py-2.5 px-3 font-semibold text-right">202611</th>
                 <th class="py-2.5 px-3 font-semibold text-right">Total</th>
                 <th class="py-2.5 px-3 font-semibold text-right">% of Selection</th>
               </tr>
@@ -529,89 +585,131 @@
 
   <script>
     // =========================================================================
-    // 1. EXACT DATA FROM UPLOADED TABLES (UPDATED FROM REPORTE OCTOBER.XLSX)
+    // 1. EXACT DATA FROM UPLOADED TABLES (UPDATED FROM REPORTE NOVEMBER.XLSX)
     // =========================================================================
 
     const ascPendingData = [
-      { name: "VICTOR HUGO LEVINERI HERNANDEZ", country: "Chile", m202609: 0, m202610: 2, total: 2 },
-      { name: "TELCOM SOLUTION S.A.", country: "Chile", m202609: 0, m202610: 8, total: 8 },
-      { name: "TELCOM SOLUTION MANQUEHUE", country: "Chile", m202609: 0, m202610: 9, total: 9 },
-      { name: "TELCOM SOLUTION LAS CONDES", country: "Chile", m202609: 0, m202610: 1, total: 1 },
-      { name: "TECNOJUMP PUERTO MONTT", country: "Chile", m202609: 0, m202610: 1, total: 1 },
-      { name: "TEC SOLUTION PTO MONTT", country: "Chile", m202609: 0, m202610: 1, total: 1 },
-      { name: "SOCIEDAD DE TECNICOS INTEGRADOS LTD", country: "Chile", m202609: 0, m202610: 2, total: 2 },
-      { name: "SOCIEDAD DE TECNICOS INTEGR. MAIPU", country: "Chile", m202609: 1, m202610: 0, total: 1 },
-      { name: "SERVITEC BOL TRINIDAD", country: "Bolivia", m202609: 3, m202610: 0, total: 3 },
-      { name: "SERVINORTE SPA", country: "Chile", m202609: 2, m202610: 0, total: 2 },
-      { name: "SERVICIOS TECNOLOGICOS HVAR SPA", country: "Chile", m202609: 0, m202610: 54, total: 54 },
-      { name: "SERVICIOS INTEGRALES EN TECNOLOGIAS", country: "Chile", m202609: 0, m202610: 2, total: 2 },
-      { name: "SERVICIO TECNICO DANIEL CONSTANZO", country: "Chile", m202609: 0, m202610: 1, total: 1 },
-      { name: "RUBEN ALFREDO QUISPE MONTOYA", country: "Bolivia", m202609: 0, m202610: 2, total: 2 },
-      { name: "POLO SERVICES SRL", country: "Bolivia", m202609: 0, m202610: 6, total: 6 },
-      { name: "POLO SERVICE SANTA CRUZ", country: "Bolivia", m202609: 0, m202610: 11, total: 11 },
-      { name: "PATRICIO ENRIQUE ESPINOSA GONZALEZ", country: "Chile", m202609: 0, m202610: 6, total: 6 },
-      { name: "JORGE EUGENIO ASALGADO NUNEZ", country: "Chile", m202609: 0, m202610: 2, total: 2 },
-      { name: "INVERSIONES Y SERVICIOS RTC SpA", country: "Chile", m202609: 1, m202610: 0, total: 1 },
-      { name: "GESTION EN TEC Y SIST POLO SERVICE", country: "Bolivia", m202609: 0, m202610: 35, total: 35 },
-      { name: "GEST TEC y SYST POLO SERVICE SCZ", country: "Bolivia", m202609: 0, m202610: 15, total: 15 },
-      { name: "GEST TEC y SYST POLO SERVICE POTOSI", country: "Bolivia", m202609: 0, m202610: 2, total: 2 },
-      { name: "GEST TEC y SYST POLO SERVICE ORURO", country: "Bolivia", m202609: 0, m202610: 1, total: 1 },
-      { name: "GEST TEC y SYST POLO SERVICE CBBA", country: "Bolivia", m202609: 0, m202610: 4, total: 4 },
-      { name: "CESER S.A.SUCRE", country: "Bolivia", m202609: 0, m202610: 11, total: 11 },
-      { name: "CESER S.A.SANTA CRUZ", country: "Bolivia", m202609: 0, m202610: 1, total: 1 },
-      { name: "CESER S.A.POTOSI", country: "Bolivia", m202609: 1, m202610: 1, total: 2 },
-      { name: "CESER S.A.COCHABAMBA", country: "Bolivia", m202609: 0, m202610: 22, total: 22 },
-      { name: "CESER S.A. LA PAZ_3", country: "Bolivia", m202609: 0, m202610: 6, total: 6 },
-      { name: "CELLSTAR CHILE S.A.", country: "Chile", m202609: 0, m202610: 1, total: 1 },
-      { name: "BRIGHTCELL LOGISTICS CHILE LIMITADA", country: "Chile", m202609: 0, m202610: 7, total: 7 }
+      { name: "VICTOR HUGO LEVINERI HERNANDEZ", country: "Chile", m202610: 1, m202611: 3, total: 4 },
+      { name: "TELCOM SOLUTION S.A.", country: "Chile", m202610: 0, m202611: 10, total: 10 },
+      { name: "TELCOM SOLUTION MANQUEHUE", country: "Chile", m202610: 0, m202611: 9, total: 9 },
+      { name: "TELCOM SOLUTION LAS CONDES", country: "Chile", m202610: 0, m202611: 5, total: 5 },
+      { name: "TECNOJUMP PUERTO MONTT", country: "Chile", m202610: 1, m202611: 0, total: 1 },
+      { name: "SOCIEDAD DE TECNICOS INTEGR. MAIPU", country: "Chile", m202610: 0, m202611: 2, total: 2 },
+      { name: "SERVITEC BOL TRINIDAD", country: "Bolivia", m202610: 0, m202611: 1, total: 1 },
+      { name: "SERVINORTE SPA", country: "Chile", m202610: 0, m202611: 2, total: 2 },
+      { name: "SERVICIOS TECNOLOGICOS HVAR SPA", country: "Chile", m202610: 2, m202611: 8, total: 10 },
+      { name: "SERVICIOS INTEGRALES EN TECNOLOGIAS", country: "Chile", m202610: 0, m202611: 2, total: 2 },
+      { name: "SERVICIOS INTEGRALES CURICO", country: "Chile", m202610: 0, m202611: 2, total: 2 },
+      { name: "RUBEN ALFREDO QUISPE MONTOYA", country: "Bolivia", m202610: 0, m202611: 2, total: 2 },
+      { name: "POLO SERVICE SANTA CRUZ", country: "Bolivia", m202610: 0, m202611: 19, total: 19 },
+      { name: "PEDRO ANDRES BRICENO FUENZALIDA", country: "Chile", m202610: 0, m202611: 1, total: 1 },
+      { name: "PATRICIO ENRIQUE ESPINOSA GONZALEZ", country: "Chile", m202610: 0, m202611: 8, total: 8 },
+      { name: "INVERSIONES Y SERVICIOS RTC SpA", country: "Chile", m202610: 0, m202611: 2, total: 2 },
+      { name: "GESTION EN TEC Y SIST POLO SERVICE", country: "Bolivia", m202610: 0, m202611: 6, total: 6 },
+      { name: "GEST TEC y SYST POLO SERVICE SCZ", country: "Bolivia", m202610: 0, m202611: 17, total: 17 },
+      { name: "GEST TEC y SYST POLO SERVICE POTOSI", country: "Bolivia", m202610: 0, m202611: 1, total: 1 },
+      { name: "GEST TEC y SYST POLO SERVICE ORURO", country: "Bolivia", m202610: 0, m202611: 2, total: 2 },
+      { name: "GEST TEC y SYST POLO SERVICE CBBA", country: "Bolivia", m202610: 0, m202611: 11, total: 11 },
+      { name: "ESCON LTDA", country: "Chile", m202610: 0, m202611: 3, total: 3 },
+      { name: "CESER S.A.SUCRE", country: "Bolivia", m202610: 0, m202611: 4, total: 4 },
+      { name: "CESER S.A.SANTA CRUZ", country: "Bolivia", m202610: 0, m202611: 7, total: 7 },
+      { name: "CESER S.A.COCHABAMBA", country: "Bolivia", m202610: 0, m202611: 14, total: 14 },
+      { name: "CESER S.A. LA PAZ_3", country: "Bolivia", m202610: 0, m202611: 6, total: 6 },
+      { name: "CELLSTAR CHILE S.A.", country: "Chile", m202610: 1, m202611: 8, total: 9 },
+      { name: "Carlos Salamanca Barraza", country: "Chile", m202610: 0, m202611: 1, total: 1 },
+      { name: "BRIGHTCELL LOGISTICS CHILE LIMITADA", country: "Chile", m202610: 0, m202611: 6, total: 6 }
     ];
 
     const iwMonthlyByCountry = {
       Chile: [
-        { month: "August", pending: 0, grDone: 202, total: 202, remarks: "Month Closed" },
-        { month: "September", pending: 4, grDone: 208, total: 212, remarks: "Month in Process" },
-        { month: "October", pending: 97, grDone: 213, total: 310, remarks: "Month in Process" }
+        { month: "September", pending: 0, grDone: 212, total: 212, remarks: "Month Closed" },
+        { month: "October", pending: 5, grDone: 305, total: 310, remarks: "Month in Process" },
+        { month: "November", pending: 72, grDone: 154, total: 226, remarks: "Month in Process" }
       ],
       Bolivia: [
-        { month: "August", pending: 0, grDone: 205, total: 205, remarks: "Month Closed" },
-        { month: "September", pending: 4, grDone: 168, total: 172, remarks: "Month in Process" },
-        { month: "October", pending: 117, grDone: 44, total: 161, remarks: "Month in Process" }
+        { month: "September", pending: 0, grDone: 172, total: 172, remarks: "Month Closed" },
+        { month: "October", pending: 0, grDone: 161, total: 161, remarks: "Month in Process" },
+        { month: "November", pending: 90, grDone: 53, total: 143, remarks: "Month in Process" }
       ]
     };
 
-    const FX_CLP_PER_USD = 993.22;
-
-    const abnormalCases = [
-      {
-        family: "OCTA",
-        partNumber: "GH82-37734A",
-        status: "10 (Under Review)",
-        defect: "[IW]MISMATCH",
-        qty: 1,
-        s10Clp: 161995,
-        s95Clp: 0,
-        totalClp: 161995
-      },
-      {
-        family: "PANEL",
-        partNumber: "BN95-11862H",
-        status: "95 (Rejected)",
-        defect: "[IW]BROKEN",
-        qty: 1,
-        s10Clp: 0,
-        s95Clp: 333247,
-        totalClp: 333247
-      }
+    // Exact 29 columns from Sheet2_Abnormal (Total = 31 YTD cases; 0 new in November)
+    const abnormalMatrixColumns = [
+      { status: 10, family: "OCTA", partNumber: "GH82-36827A", defect: "[IW]NDF" },
+      { status: 10, family: "OCTA", partNumber: "GH82-37734A", defect: "[IW]MISMATCH" },
+      { status: 20, family: "BATTERY", partNumber: "GH82-31204A", defect: "MISSING ITEMS (Including FPCB)" },
+      { status: 20, family: "CAMARA", partNumber: "GH96-17822A", defect: "MISSING ITEMS (Including FPCB)" },
+      { status: 20, family: "MOBILE PBA", partNumber: "GH81-26445A", defect: "MISSING ITEMS (Including FPCB)" },
+      { status: 20, family: "MOBILE PBA", partNumber: "GH82-33588A", defect: "MISSING ITEMS (Including FPCB)" },
+      { status: 20, family: "MOBILE PBA", partNumber: "GH82-37152A", defect: "[IW]BROKEN" },
+      { status: 20, family: "OCTA", partNumber: "GH82-31236A", defect: "MISSING ITEMS (Including FPCB)" },
+      { status: 20, family: "OCTA", partNumber: "GH82-36327A", defect: "[IW]BROKEN" },
+      { status: 20, family: "OCTA", partNumber: "GH82-36588A", defect: "[IW]NDF" },
+      { status: 20, family: "OCTA", partNumber: "GH82-36827A", defect: "MISSING ITEMS (Including FPCB)" },
+      { status: 20, family: "OCTA", partNumber: "GH82-36841A", defect: "[IW]NDF" },
+      { status: 20, family: "OCTA", partNumber: "GH82-37578A", defect: "[IW]BROKEN" },
+      { status: 20, family: "OCTA", partNumber: "GH82-38045A", defect: "[IW]BROKEN" },
+      { status: 20, family: "PANEL", partNumber: "BN81-25029A", defect: "[IW]BROKEN" },
+      { status: 20, family: "PANEL", partNumber: "BN81-26079A", defect: "MISSING ITEMS (Including FPCB)" },
+      { status: 20, family: "PANEL", partNumber: "BN95-11042A", defect: "[IW]BROKEN" },
+      { status: 20, family: "PANEL", partNumber: "BN95-11598E", defect: "[IW]BROKEN" },
+      { status: 95, family: "MOBILE PBA", partNumber: "GH82-35414A", defect: "[IW]WATER LOGGED" },
+      { status: 95, family: "OCTA", partNumber: "GH82-20838C", defect: "[IW]IMEI(SERIAL NO.) MISMATCH" },
+      { status: 95, family: "OCTA", partNumber: "GH82-33385A", defect: "[IW]BROKEN" },
+      { status: 95, family: "OCTA", partNumber: "GH82-33385A", defect: "[IW]CRACK LCD" },
+      { status: 95, family: "OCTA", partNumber: "GH82-36827A", defect: "[IW]BROKEN" },
+      { status: 95, family: "PANEL", partNumber: "BN95-10979A", defect: "[IW]BROKEN" },
+      { status: 95, family: "PANEL", partNumber: "BN95-11860A", defect: "[IW]BROKEN" },
+      { status: 95, family: "PANEL", partNumber: "BN95-11863G", defect: "[IW]NDF" },
+      { status: 95, family: "PANEL", partNumber: "BN07-01624B", defect: "[IW]BROKEN" },
+      { status: 95, family: "PANEL", partNumber: "BN95-08406A", defect: "[IW]BROKEN" },
+      { status: 95, family: "PANEL", partNumber: "BN95-11862H", defect: "[IW]BROKEN" }
     ];
+
+    // Exact 11 service rows from Sheet2_Abnormal (Total = 31 YTD cases)
+    const abnormalMatrixServices = [
+      { name: "BRIGHTCELL LOGISTICS CHILE LIMITADA", values: [0,0,0,0,0,0,0,0,1,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0] },
+      { name: "CELLSTAR CHILE S.A.",                 values: [1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0] },
+      { name: "PEDRO ANDRES BRICENO FUENZALIDA",     values: [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0] },
+      { name: "SERVICIOS INTEGRALES EN TECNOLOGIAS", values: [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0] },
+      { name: "SERVICIOS INTEGRALES LIMITADA",       values: [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0] },
+      { name: "SERVICIOS TECNOLOGICOS HVAR SPA",     values: [0,1,0,0,0,0,1,0,0,0,0,0,1,0,1,0,0,1,2,0,0,0,0,1,1,0,0,0,1] },
+      { name: "TEC SOLUTION PTO MONTT",              values: [0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,1,1,0,0,0,0,0,0,0,0] },
+      { name: "TELCOM SOLUTION LAS CONDES",          values: [0,0,1,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0] },
+      { name: "TELCOM SOLUTION MANQUEHUE",           values: [0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0] },
+      { name: "TELCOM SOLUTION S.A.",                values: [0,0,0,1,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0] },
+      { name: "VICTOR HUGO LEVINERI HERNANDEZ",      values: [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1,0,0] }
+    ];
+
+    // Normalized structured records derived directly from the exact matrix above
+    const abnormalYtdRecords = [];
+    abnormalMatrixServices.forEach(row => {
+      row.values.forEach((qty, colIdx) => {
+        if (qty > 0) {
+          const col = abnormalMatrixColumns[colIdx];
+          abnormalYtdRecords.push({
+            service: row.name,
+            status: col.status,
+            family: col.family,
+            partNumber: col.partNumber,
+            defect: col.defect,
+            qty
+          });
+        }
+      });
+    });
 
     // State
     let selectedCountry = "ALL";
     let selectedCurrency = "CLP";
+    let selectedAbnormalStatus = "ALL";
+    let selectedAbnormalTableView = "grouped"; // 'grouped' | 'flat'
+    const expandedAbnormalServices = new Set();
 
     // Chart instances
     let chartIwMonthlyInstance = null;
     let chartAscPendingInstance = null;
-    let chartAbnormalPriceInstance = null;
+    let chartTop5AbnormalServicesInstance = null;
 
     // Common Chart.js defaults for White Background
     Chart.defaults.color = "#475569";
@@ -765,8 +863,8 @@
         data: {
           labels: ["BATTERY", "OCTA", "OTROS MX", "MOBILE PBA", "CAMARA", "Manos libres"],
           datasets: [{
-            label: "MX October Receipts",
-            data: [645, 474, 143, 90, 59, 10],
+            label: "MX November Receipts",
+            data: [634, 191, 79, 74, 51, 28],
             backgroundColor: ["#2563eb", "#3b82f6", "#60a5fa", "#38bdf8", "#818cf8", "#94a3b8"],
             borderRadius: 6
           }]
@@ -778,11 +876,11 @@
       new Chart(document.getElementById("chartNpcReceipts").getContext("2d"), {
         type: "bar",
         data: {
-          labels: ["NPC LCD", "NPC BATTERY", "NPC BOARD", "NPC OTHER", "OTROS NPC"],
+          labels: ["NPC BOARD", "NPC LCD", "NPC OTHER", "NPC BATTERY", "NPC CASE", "NPC HHD"],
           datasets: [{
-            label: "NPC October Receipts",
-            data: [6, 6, 5, 5, 1],
-            backgroundColor: ["#7c3aed", "#8b5cf6", "#a855f7", "#c084fc", "#64748b"],
+            label: "NPC November Receipts",
+            data: [4, 3, 2, 1, 1, 1],
+            backgroundColor: ["#7c3aed", "#8b5cf6", "#a855f7", "#c084fc", "#a78bfa", "#64748b"],
             borderRadius: 6
           }]
         },
@@ -793,25 +891,26 @@
       new Chart(document.getElementById("chartTvReceipts").getContext("2d"), {
         type: "bar",
         data: {
-          labels: ["OPEN CELL", "PANEL", "Control Remoto"],
+          labels: ["OPEN CELL", "PANEL"],
           datasets: [{
-            label: "DTV October Receipts",
-            data: [99, 28, 3],
-            backgroundColor: ["#059669", "#10b981", "#34d399"],
-            borderRadius: 6
+            label: "DTV November Receipts",
+            data: [46, 18],
+            backgroundColor: ["#059669", "#10b981"],
+            borderRadius: 6,
+            barPercentage: 0.55
           }]
         },
         options: commonBarOptions
       });
 
-      // 4. Separated Period Comparison Chart — MX (25.10 vs 26.10)
+      // 4. Separated Period Comparison Chart — MX (25.11 vs 26.11)
       new Chart(document.getElementById("chartPeriodMx").getContext("2d"), {
         type: "bar",
         data: {
-          labels: ["Period 25.10", "Period 26.10"],
+          labels: ["Period 25.11", "Period 26.11"],
           datasets: [{
             label: "MX Receipts",
-            data: [2030, 1421],
+            data: [1486, 1057],
             backgroundColor: ["#64748b", "#3b82f6"],
             borderRadius: 6,
             barPercentage: 0.55
@@ -820,14 +919,14 @@
         options: commonBarOptions
       });
 
-      // 5. Separated Period Comparison Chart — NPC (25.10 vs 26.10)
+      // 5. Separated Period Comparison Chart — NPC (25.11 vs 26.11)
       new Chart(document.getElementById("chartPeriodNpc").getContext("2d"), {
         type: "bar",
         data: {
-          labels: ["Period 25.10", "Period 26.10"],
+          labels: ["Period 25.11", "Period 26.11"],
           datasets: [{
             label: "NPC Receipts",
-            data: [28, 23],
+            data: [21, 12],
             backgroundColor: ["#64748b", "#8b5cf6"],
             borderRadius: 6,
             barPercentage: 0.55
@@ -836,14 +935,14 @@
         options: commonBarOptions
       });
 
-      // 6. Separated Period Comparison Chart — DTV (25.10 vs 26.10)
+      // 6. Separated Period Comparison Chart — DTV (25.11 vs 26.11)
       new Chart(document.getElementById("chartPeriodDtv").getContext("2d"), {
         type: "bar",
         data: {
-          labels: ["Period 25.10", "Period 26.10"],
+          labels: ["Period 25.11", "Period 26.11"],
           datasets: [{
             label: "DTV Receipts",
-            data: [61, 130],
+            data: [63, 64],
             backgroundColor: ["#64748b", "#10b981"],
             borderRadius: 6,
             barPercentage: 0.55
@@ -854,20 +953,11 @@
     }
 
     // =========================================================================
-    // 3. SECTION 2 LOGIC: ABNORMAL & CURRENCY CONVERSION
+    // 3. SECTION 2 LOGIC: ABNORMAL, CURRENCY TOGGLE & ORDERED SERVICE TABLE
     // =========================================================================
 
-    function formatCurrency(clpAmount, currency) {
-      if (currency === "CLP") {
-        return "$" + Math.round(clpAmount).toLocaleString("en-US") + " CLP";
-      } else {
-        const usd = clpAmount / FX_CLP_PER_USD;
-        return "$" + usd.toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 }) + " USD";
-      }
-    }
-
-    function convertValue(clpAmount, currency) {
-      return currency === "CLP" ? clpAmount : Number((clpAmount / FX_CLP_PER_USD).toFixed(2));
+    function formatZeroCurrency(currency) {
+      return currency === "CLP" ? "$0 CLP" : "$0.00 USD";
     }
 
     function setAbnormalCurrency(currency) {
@@ -885,118 +975,379 @@
       updateAbnormalSection();
     }
 
-    function updateAbnormalSection() {
-      const totalClp = 495242;
-      const s10Clp = 161995;
-      const s95Clp = 333247;
+    function setAbnormalServiceStatus(status) {
+      selectedAbnormalStatus = status;
 
-      const altCurrency = selectedCurrency === "CLP" ? "USD" : "CLP";
+      ["ALL", 10, 20, 95].forEach(s => {
+        const btn = document.getElementById(`btn-abn-status-${s}`);
+        if (s === status) {
+          btn.classList.add("active");
+        } else {
+          btn.classList.remove("active");
+        }
+      });
 
-      document.getElementById("kpi-abn-total").textContent = formatCurrency(totalClp, selectedCurrency);
-      document.getElementById("kpi-abn-total-sub").textContent = `Equivalent: ${formatCurrency(totalClp, altCurrency)}`;
-      document.getElementById("kpi-abn-s10").textContent = formatCurrency(s10Clp, selectedCurrency);
-      document.getElementById("kpi-abn-s95").textContent = formatCurrency(s95Clp, selectedCurrency);
+      renderAbnormalServiceTable();
+    }
 
-      document.getElementById("badge-currency").textContent = `Currency: ${selectedCurrency}`;
-      document.getElementById("th-abn-amount").textContent = `Amount (${selectedCurrency})`;
+    function setAbnormalTableView(viewMode) {
+      selectedAbnormalTableView = viewMode;
 
-      // Render Abnormal Table (Indigo / Cyan / Violet Palette)
-      const tbody = document.getElementById("table-abnormal-body");
-      tbody.innerHTML = abnormalCases.map(c => `
-        <tr class="hover:bg-indigo-50/30">
-          <td class="py-2.5 px-3 font-semibold text-slate-900">${c.family}</td>
-          <td class="py-2.5 px-3 font-mono text-indigo-600 font-semibold">${c.partNumber}</td>
-          <td class="py-2.5 px-3">${c.status}</td>
-          <td class="py-2.5 px-3">
-            <span class="px-2 py-0.5 rounded bg-cyan-50 text-cyan-800 border border-cyan-200 font-mono text-[11px]">${c.defect}</span>
-          </td>
-          <td class="py-2.5 px-3 text-right">${c.qty}</td>
-          <td class="py-2.5 px-3 text-right font-semibold text-slate-900">${formatCurrency(c.totalClp, selectedCurrency)}</td>
-        </tr>
-      `).join("");
+      ["grouped", "flat"].forEach(mode => {
+        const btn = document.getElementById(`btn-abn-view-${mode}`);
+        if (mode === viewMode) {
+          btn.classList.add("active");
+        } else {
+          btn.classList.remove("active");
+        }
+      });
 
-      const tfoot = document.getElementById("table-abnormal-foot");
-      tfoot.innerHTML = `
-        <tr>
-          <td class="py-2.5 px-3" colspan="4">Total October Abnormal</td>
-          <td class="py-2.5 px-3 text-right">2</td>
-          <td class="py-2.5 px-3 text-right text-indigo-700">${formatCurrency(totalClp, selectedCurrency)}</td>
-        </tr>
-      `;
+      const expandBtn = document.getElementById("btn-toggle-expand-all");
+      const titleEl = document.getElementById("abn-table-title");
+      const subtitleEl = document.getElementById("abn-table-subtitle");
 
-      // Render Abnormal Valuation Chart (Values on top of bars, no side axis)
-      if (chartAbnormalPriceInstance) chartAbnormalPriceInstance.destroy();
-      const ctxAbn = document.getElementById("chartAbnormalPrice").getContext("2d");
-      chartAbnormalPriceInstance = new Chart(ctxAbn, {
+      if (viewMode === "grouped") {
+        expandBtn.classList.remove("hidden");
+        titleEl.textContent = "Abnormals Summary by Service (Click any service to expand details)";
+        subtitleEl.textContent = "Ordered by total abnormal cases — expand a service row to view its exact Status, Family, Part Number, and Defect Classification";
+      } else {
+        expandBtn.classList.add("hidden");
+        titleEl.textContent = "Detailed Abnormals Register by Service";
+        subtitleEl.textContent = "Complete flat register ordered by service volume, CD Bill Status, Family, Part Number, and Defect Classification";
+      }
+
+      renderAbnormalServiceTable();
+    }
+
+    function toggleServiceRow(serviceName) {
+      if (expandedAbnormalServices.has(serviceName)) {
+        expandedAbnormalServices.delete(serviceName);
+      } else {
+        expandedAbnormalServices.add(serviceName);
+      }
+      renderAbnormalServiceTable();
+    }
+
+    function toggleExpandAllServices() {
+      const filteredRecords = getFilteredAbnormalRecords();
+      const serviceNames = [...new Set(filteredRecords.map(r => r.service))];
+      const allExpanded = serviceNames.length > 0 && serviceNames.every(name => expandedAbnormalServices.has(name));
+
+      if (allExpanded) {
+        expandedAbnormalServices.clear();
+      } else {
+        serviceNames.forEach(name => expandedAbnormalServices.add(name));
+      }
+      renderAbnormalServiceTable();
+    }
+
+    function initTop5AbnormalServicesChart() {
+      const summaries = abnormalMatrixServices.map(row => {
+        let s10 = 0, s20 = 0, s95 = 0;
+        row.values.forEach((val, idx) => {
+          if (!val) return;
+          const st = abnormalMatrixColumns[idx].status;
+          if (st === 10) s10 += val;
+          else if (st === 20) s20 += val;
+          else if (st === 95) s95 += val;
+        });
+        return { service: row.name, s10, s20, s95, total: s10 + s20 + s95 };
+      });
+
+      const top5 = summaries
+        .sort((a, b) => b.total - a.total || a.service.localeCompare(b.service))
+        .slice(0, 5);
+
+      if (chartTop5AbnormalServicesInstance) chartTop5AbnormalServicesInstance.destroy();
+      const ctxTop5 = document.getElementById("chartTop5AbnormalServices").getContext("2d");
+      chartTop5AbnormalServicesInstance = new Chart(ctxTop5, {
         type: "bar",
         data: {
-          labels: ["OCTA (GH82-37734A)", "PANEL (BN95-11862H)", "Total Valuation"],
+          labels: top5.map(d => d.service.length > 34 ? d.service.slice(0, 34) + "…" : d.service),
           datasets: [
             {
-              label: `Status 10 - Under Review (${selectedCurrency})`,
-              data: [
-                convertValue(161995, selectedCurrency),
-                convertValue(0, selectedCurrency),
-                convertValue(161995, selectedCurrency)
-              ],
+              label: "Status 10",
+              data: top5.map(d => d.s10),
               backgroundColor: "#0891b2",
-              borderRadius: 6
+              borderRadius: 4
             },
             {
-              label: `Status 95 - Rejected (${selectedCurrency})`,
-              data: [
-                convertValue(0, selectedCurrency),
-                convertValue(333247, selectedCurrency),
-                convertValue(333247, selectedCurrency)
-              ],
+              label: "Status 20",
+              data: top5.map(d => d.s20),
+              backgroundColor: "#4f46e5",
+              borderRadius: 4
+            },
+            {
+              label: "Status 95",
+              data: top5.map(d => d.s95),
               backgroundColor: "#6d28d9",
-              borderRadius: 6
+              borderRadius: 4
             }
           ]
         },
         options: {
+          indexAxis: "y",
           responsive: true,
           maintainAspectRatio: false,
+          layout: { padding: { right: 32 } },
           plugins: {
             legend: { position: "top", labels: { boxWidth: 12, padding: 14, color: "#334155" } },
             barValueLabels: {
               display: true,
               hideZero: true,
-              showSegmentValues: false,
-              color: "#0f172a",
-              formatter: (val) =>
-                selectedCurrency === "CLP"
-                  ? "$" + Math.round(val).toLocaleString("en-US")
-                  : "$" + Number(val).toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 })
+              showSegmentValues: true,
+              color: "#0f172a"
             },
             tooltip: {
               callbacks: {
-                label: (ctx) => `${ctx.dataset.label}: ${
-                  selectedCurrency === "CLP"
-                    ? "$" + Math.round(ctx.raw).toLocaleString("en-US") + " CLP"
-                    : "$" + Number(ctx.raw).toFixed(2) + " USD"
-                }`
+                title: (items) => top5[items[0].dataIndex].service
               }
             }
           },
           scales: {
             x: {
               stacked: true,
-              grid: { display: false },
-              border: { color: "#cbd5e1" },
-              ticks: { color: "#475569" }
-            },
-            y: {
-              stacked: true,
               beginAtZero: true,
-              grace: "22%",
+              grace: "15%",
               grid: { display: false },
               border: { display: false },
               ticks: { display: false }
+            },
+            y: {
+              stacked: true,
+              grid: { display: false },
+              border: { color: "#cbd5e1" },
+              ticks: {
+                font: { size: 11, weight: 500 },
+                color: "#1e293b"
+              }
             }
           }
         }
       });
+    }
+
+    function getStatusBadgeHtml(status) {
+      if (status === 10) {
+        return `<span class="inline-flex items-center px-2 py-0.5 rounded-full text-[10px] font-semibold bg-cyan-50 text-cyan-800 border border-cyan-200 whitespace-nowrap">Status 10</span>`;
+      }
+      if (status === 20) {
+        return `<span class="inline-flex items-center px-2 py-0.5 rounded-full text-[10px] font-semibold bg-indigo-50 text-indigo-800 border border-indigo-200 whitespace-nowrap">Status 20</span>`;
+      }
+      return `<span class="inline-flex items-center px-2 py-0.5 rounded-full text-[10px] font-semibold bg-violet-50 text-violet-800 border border-violet-200 whitespace-nowrap">Status 95</span>`;
+    }
+
+    function getFilteredAbnormalRecords() {
+      const query = (document.getElementById("abnormal-service-search")?.value || "").toLowerCase().trim();
+      return abnormalYtdRecords.filter(r => {
+        const matchStatus = selectedAbnormalStatus === "ALL" || r.status === selectedAbnormalStatus;
+        if (!matchStatus) return false;
+        if (!query) return true;
+        return (
+          r.service.toLowerCase().includes(query) ||
+          r.family.toLowerCase().includes(query) ||
+          r.partNumber.toLowerCase().includes(query) ||
+          r.defect.toLowerCase().includes(query) ||
+          String(r.status) === query
+        );
+      });
+    }
+
+    function renderAbnormalServiceTable() {
+      const records = getFilteredAbnormalRecords();
+      const thead = document.getElementById("table-abn-service-head");
+      const tbody = document.getElementById("table-abn-service-body");
+      const tfoot = document.getElementById("table-abn-service-foot");
+      const badge = document.getElementById("badge-abn-table-count");
+      const expandBtn = document.getElementById("btn-toggle-expand-all");
+
+      const totalCases = records.reduce((acc, r) => acc + r.qty, 0);
+
+      // Group records by service
+      const groupedMap = new Map();
+      records.forEach(r => {
+        if (!groupedMap.has(r.service)) {
+          groupedMap.set(r.service, {
+            service: r.service,
+            s10: 0,
+            s20: 0,
+            s95: 0,
+            total: 0,
+            families: new Set(),
+            items: []
+          });
+        }
+        const entry = groupedMap.get(r.service);
+        if (r.status === 10) entry.s10 += r.qty;
+        else if (r.status === 20) entry.s20 += r.qty;
+        else if (r.status === 95) entry.s95 += r.qty;
+        entry.total += r.qty;
+        entry.families.add(r.family);
+        entry.items.push(r);
+      });
+
+      const groupedServices = Array.from(groupedMap.values())
+        .sort((a, b) => b.total - a.total || a.service.localeCompare(b.service));
+
+      badge.textContent = `${totalCases} Cases • ${groupedServices.length} Services`;
+
+      if (records.length === 0) {
+        thead.innerHTML = "";
+        tbody.innerHTML = `<tr><td class="py-8 px-4 text-center text-slate-400">No abnormal records match your filter.</td></tr>`;
+        tfoot.innerHTML = "";
+        return;
+      }
+
+      if (selectedAbnormalTableView === "grouped") {
+        const allExpanded = groupedServices.every(g => expandedAbnormalServices.has(g.service));
+        expandBtn.textContent = allExpanded ? "Collapse All" : "Expand All";
+
+        thead.innerHTML = `
+          <tr class="bg-indigo-50/80 text-indigo-950 border-b border-indigo-200">
+            <th class="py-2.5 px-3 font-semibold">Service Name (ASC)</th>
+            <th class="py-2.5 px-3 font-semibold text-center">Status 10</th>
+            <th class="py-2.5 px-3 font-semibold text-center">Status 20</th>
+            <th class="py-2.5 px-3 font-semibold text-center">Status 95</th>
+            <th class="py-2.5 px-3 font-semibold">Families Involved</th>
+            <th class="py-2.5 px-3 font-semibold text-right">Total</th>
+            <th class="py-2.5 px-3 font-semibold text-right">% Share</th>
+          </tr>
+        `;
+
+        const sum10 = groupedServices.reduce((a, g) => a + g.s10, 0);
+        const sum20 = groupedServices.reduce((a, g) => a + g.s20, 0);
+        const sum95 = groupedServices.reduce((a, g) => a + g.s95, 0);
+
+        tbody.innerHTML = groupedServices.map((g, idx) => {
+          const isExpanded = expandedAbnormalServices.has(g.service);
+          const share = totalCases > 0 ? ((g.total / totalCases) * 100).toFixed(1) : "0.0";
+          const safeName = g.service.replace(/'/g, "\\'");
+          const sortedItems = [...g.items].sort((a, b) => a.status - b.status || a.family.localeCompare(b.family) || a.partNumber.localeCompare(b.partNumber));
+
+          const detailRow = isExpanded ? `
+            <tr class="bg-slate-50/80">
+              <td colspan="7" class="p-3 sm:px-6 border-b border-indigo-100">
+                <div class="bg-white border border-indigo-100 rounded-lg overflow-hidden shadow-sm">
+                  <table class="w-full text-left text-[11px]">
+                    <thead class="bg-slate-50 text-slate-600 border-b border-slate-200">
+                      <tr>
+                        <th class="py-2 px-3 font-semibold">CD Bill Status</th>
+                        <th class="py-2 px-3 font-semibold">Family</th>
+                        <th class="py-2 px-3 font-semibold">Part Number</th>
+                        <th class="py-2 px-3 font-semibold">Defect Classification</th>
+                        <th class="py-2 px-3 font-semibold text-right">Qty</th>
+                      </tr>
+                    </thead>
+                    <tbody class="divide-y divide-slate-100 text-slate-700">
+                      ${sortedItems.map(item => `
+                        <tr class="hover:bg-indigo-50/30">
+                          <td class="py-2 px-3">${getStatusBadgeHtml(item.status)}</td>
+                          <td class="py-2 px-3 font-semibold text-slate-800">${item.family}</td>
+                          <td class="py-2 px-3 font-mono text-indigo-700 font-semibold">${item.partNumber}</td>
+                          <td class="py-2 px-3">
+                            <span class="inline-block px-2 py-0.5 rounded bg-slate-100 text-slate-700 font-mono text-[10px]">${item.defect}</span>
+                          </td>
+                          <td class="py-2 px-3 text-right font-bold text-slate-900">${item.qty}</td>
+                        </tr>
+                      `).join("")}
+                    </tbody>
+                  </table>
+                </div>
+              </td>
+            </tr>
+          ` : "";
+
+          return `
+            <tr onclick="toggleServiceRow('${safeName}')" class="cursor-pointer hover:bg-indigo-50/40 transition ${isExpanded ? 'bg-indigo-50/30' : ''}">
+              <td class="py-2.5 px-3 font-semibold text-slate-900">
+                <div class="flex items-center gap-2">
+                  <span class="inline-flex items-center justify-center w-5 h-5 rounded-md bg-indigo-50 text-indigo-700 text-[10px] font-bold border border-indigo-100 shrink-0">${isExpanded ? '▾' : '▸'}</span>
+                  <span class="text-[10px] font-bold text-slate-400 w-4">${idx + 1}.</span>
+                  <span>${g.service}</span>
+                </div>
+              </td>
+              <td class="py-2.5 px-3 text-center">
+                ${g.s10 > 0 ? `<span class="inline-flex items-center justify-center min-w-[24px] h-5 px-1.5 rounded-full bg-cyan-100 text-cyan-900 font-bold text-[11px]">${g.s10}</span>` : `<span class="text-slate-300">-</span>`}
+              </td>
+              <td class="py-2.5 px-3 text-center">
+                ${g.s20 > 0 ? `<span class="inline-flex items-center justify-center min-w-[24px] h-5 px-1.5 rounded-full bg-indigo-100 text-indigo-900 font-bold text-[11px]">${g.s20}</span>` : `<span class="text-slate-300">-</span>`}
+              </td>
+              <td class="py-2.5 px-3 text-center">
+                ${g.s95 > 0 ? `<span class="inline-flex items-center justify-center min-w-[24px] h-5 px-1.5 rounded-full bg-violet-100 text-violet-900 font-bold text-[11px]">${g.s95}</span>` : `<span class="text-slate-300">-</span>`}
+              </td>
+              <td class="py-2.5 px-3">
+                <div class="flex flex-wrap gap-1">
+                  ${[...g.families].sort().map(f => `<span class="px-2 py-0.5 rounded bg-slate-100 text-slate-700 font-medium text-[10px] border border-slate-200">${f}</span>`).join("")}
+                </div>
+              </td>
+              <td class="py-2.5 px-3 text-right font-bold text-indigo-900">${g.total}</td>
+              <td class="py-2.5 px-3 text-right text-slate-500 font-medium">${share}%</td>
+            </tr>
+            ${detailRow}
+          `;
+        }).join("");
+
+        tfoot.innerHTML = `
+          <tr class="bg-indigo-50/80 font-bold text-slate-900 border-t border-indigo-200">
+            <td class="py-2.5 px-3">Total (${groupedServices.length} Services)</td>
+            <td class="py-2.5 px-3 text-center text-cyan-800">${sum10}</td>
+            <td class="py-2.5 px-3 text-center text-indigo-800">${sum20}</td>
+            <td class="py-2.5 px-3 text-center text-violet-800">${sum95}</td>
+            <td class="py-2.5 px-3 text-slate-500 font-normal text-[11px]">All Families</td>
+            <td class="py-2.5 px-3 text-right text-indigo-900">${totalCases}</td>
+            <td class="py-2.5 px-3 text-right">100.0%</td>
+          </tr>
+        `;
+      } else {
+        // Flat Detailed List ordered by Service total descending, then Status, Family, Part Number
+        const serviceOrder = new Map(groupedServices.map((g, i) => [g.service, i]));
+        const flatSorted = [...records].sort((a, b) =>
+          (serviceOrder.get(a.service) - serviceOrder.get(b.service)) ||
+          (a.status - b.status) ||
+          a.family.localeCompare(b.family) ||
+          a.partNumber.localeCompare(b.partNumber)
+        );
+
+        thead.innerHTML = `
+          <tr class="bg-indigo-50/80 text-indigo-950 border-b border-indigo-200">
+            <th class="py-2.5 px-3 font-semibold">Service Name (ASC)</th>
+            <th class="py-2.5 px-3 font-semibold">CD Bill Status</th>
+            <th class="py-2.5 px-3 font-semibold">Family</th>
+            <th class="py-2.5 px-3 font-semibold">Part Number</th>
+            <th class="py-2.5 px-3 font-semibold">Defect Classification</th>
+            <th class="py-2.5 px-3 font-semibold text-right">Qty</th>
+          </tr>
+        `;
+
+        tbody.innerHTML = flatSorted.map(item => `
+          <tr class="hover:bg-indigo-50/30">
+            <td class="py-2 px-3 font-medium text-slate-900">${item.service}</td>
+            <td class="py-2 px-3">${getStatusBadgeHtml(item.status)}</td>
+            <td class="py-2 px-3 font-semibold text-slate-800">${item.family}</td>
+            <td class="py-2 px-3 font-mono text-indigo-700 font-semibold">${item.partNumber}</td>
+            <td class="py-2 px-3">
+              <span class="inline-block px-2 py-0.5 rounded bg-slate-100 text-slate-700 font-mono text-[10px]">${item.defect}</span>
+            </td>
+            <td class="py-2 px-3 text-right font-bold text-slate-900">${item.qty}</td>
+          </tr>
+        `).join("");
+
+        tfoot.innerHTML = `
+          <tr class="bg-indigo-50/80 font-bold text-slate-900 border-t border-indigo-200">
+            <td class="py-2.5 px-3" colspan="5">Total (${flatSorted.length} Line Items across ${groupedServices.length} Services)</td>
+            <td class="py-2.5 px-3 text-right text-indigo-900">${totalCases}</td>
+          </tr>
+        `;
+      }
+    }
+
+    function updateAbnormalSection() {
+      const altCurrency = selectedCurrency === "CLP" ? "USD" : "CLP";
+      document.getElementById("kpi-abn-total").textContent = formatZeroCurrency(selectedCurrency);
+      document.getElementById("kpi-abn-total-sub").textContent = `Equivalent: ${formatZeroCurrency(altCurrency)}`;
+      document.getElementById("kpi-abn-s10").textContent = formatZeroCurrency(selectedCurrency);
+      document.getElementById("kpi-abn-s95").textContent = formatZeroCurrency(selectedCurrency);
+      document.getElementById("badge-currency").textContent = `Currency: ${selectedCurrency}`;
     }
 
     // =========================================================================
@@ -1039,29 +1390,29 @@
         ? ascPendingData
         : ascPendingData.filter(d => d.country === selectedCountry);
 
-      const sum202609 = filteredAsc.reduce((acc, r) => acc + r.m202609, 0);
       const sum202610 = filteredAsc.reduce((acc, r) => acc + r.m202610, 0);
+      const sum202611 = filteredAsc.reduce((acc, r) => acc + r.m202611, 0);
       const sumTotal = filteredAsc.reduce((acc, r) => acc + r.total, 0);
 
       const iwRows = getIwMonthlyData(selectedCountry);
-      const sepRow = iwRows.find(r => r.month === "September");
       const octRow = iwRows.find(r => r.month === "October");
+      const novRow = iwRows.find(r => r.month === "November");
 
-      const sepPendingPct = sepRow && sepRow.total > 0 ? ((sepRow.pending / sepRow.total) * 100).toFixed(2) : "0.00";
       const octPendingPct = octRow && octRow.total > 0 ? ((octRow.pending / octRow.total) * 100).toFixed(2) : "0.00";
-      const octGrPct = octRow && octRow.total > 0 ? ((octRow.grDone / octRow.total) * 100).toFixed(2) : "0.00";
+      const novPendingPct = novRow && novRow.total > 0 ? ((novRow.pending / novRow.total) * 100).toFixed(2) : "0.00";
+      const novGrPct = novRow && novRow.total > 0 ? ((novRow.grDone / novRow.total) * 100).toFixed(2) : "0.00";
 
       // Update KPI cards
       document.getElementById("kpi-asc-total").textContent = sumTotal.toLocaleString("en-US");
       document.getElementById("kpi-asc-sub").textContent = `${filteredAsc.length} Active ASCs (${selectedCountry === "ALL" ? "Chile + Bolivia" : selectedCountry})`;
-      document.getElementById("kpi-asc-202609").textContent = sum202609.toLocaleString("en-US");
-      document.getElementById("kpi-asc-202609-sub").textContent = `${sepPendingPct}% IW Pending (Sept)`;
       document.getElementById("kpi-asc-202610").textContent = sum202610.toLocaleString("en-US");
       document.getElementById("kpi-asc-202610-sub").textContent = `${octPendingPct}% IW Pending (Oct)`;
-      document.getElementById("kpi-oct-gr").textContent = octRow.grDone.toLocaleString("en-US");
-      document.getElementById("kpi-oct-gr-rate").textContent = `${octGrPct}% GR Rate (Oct)`;
-      document.getElementById("kpi-oct-iw-pending").textContent = octRow.pending.toLocaleString("en-US");
-      document.getElementById("kpi-oct-iw-total").textContent = `Out of ${octRow.total.toLocaleString("en-US")} Total Oct IW`;
+      document.getElementById("kpi-asc-202611").textContent = sum202611.toLocaleString("en-US");
+      document.getElementById("kpi-asc-202611-sub").textContent = `${novPendingPct}% IW Pending (Nov)`;
+      document.getElementById("kpi-nov-gr").textContent = novRow.grDone.toLocaleString("en-US");
+      document.getElementById("kpi-nov-gr-rate").textContent = `${novGrPct}% GR Rate (Nov)`;
+      document.getElementById("kpi-nov-iw-pending").textContent = novRow.pending.toLocaleString("en-US");
+      document.getElementById("kpi-nov-iw-total").textContent = `Out of ${novRow.total.toLocaleString("en-US")} Total Nov IW`;
 
       document.getElementById("badge-country-iw").textContent =
         selectedCountry === "ALL" ? "All (Chile + Bolivia)" : selectedCountry;
@@ -1134,7 +1485,7 @@
       });
 
       // Sort ASCs descending by Total and take Top 10 for horizontal bar chart with values at bar end
-      const sortedAsc = [...filteredAsc].sort((a, b) => b.total - a.total);
+      const sortedAsc = [...filteredAsc].sort((a, b) => b.total - a.total || a.name.localeCompare(b.name));
       const top10Asc = sortedAsc.slice(0, 10);
       document.getElementById("asc-count-badge").textContent = `Top ${top10Asc.length} of ${sortedAsc.length} ASCs`;
 
@@ -1146,14 +1497,14 @@
           labels: top10Asc.map(r => r.name.length > 28 ? r.name.slice(0, 28) + "…" : r.name),
           datasets: [
             {
-              label: "202609",
-              data: top10Asc.map(r => r.m202609),
+              label: "202610",
+              data: top10Asc.map(r => r.m202610),
               backgroundColor: "#f59e0b",
               borderRadius: 4
             },
             {
-              label: "202610",
-              data: top10Asc.map(r => r.m202610),
+              label: "202611",
+              data: top10Asc.map(r => r.m202611),
               backgroundColor: "#3b82f6",
               borderRadius: 4
             }
@@ -1211,10 +1562,10 @@
 
       const filtered = baseList
         .filter(d => d.name.toLowerCase().includes(query))
-        .sort((a, b) => b.total - a.total);
+        .sort((a, b) => b.total - a.total || a.name.localeCompare(b.name));
 
-      const sum202609 = filtered.reduce((acc, r) => acc + r.m202609, 0);
       const sum202610 = filtered.reduce((acc, r) => acc + r.m202610, 0);
+      const sum202611 = filtered.reduce((acc, r) => acc + r.m202611, 0);
       const sumTotal = filtered.reduce((acc, r) => acc + r.total, 0);
 
       const tbody = document.getElementById("table-asc-body");
@@ -1229,8 +1580,8 @@
             <td class="py-2 px-3">
               <span class="px-2 py-0.5 rounded-full text-[10px] font-semibold border ${badgeColor}">${r.country}</span>
             </td>
-            <td class="py-2 px-3 text-right ${r.m202609 > 0 ? 'text-amber-600 font-semibold' : 'text-slate-400'}">${r.m202609 || '-'}</td>
-            <td class="py-2 px-3 text-right ${r.m202610 > 0 ? 'text-blue-600 font-semibold' : 'text-slate-400'}">${r.m202610 || '-'}</td>
+            <td class="py-2 px-3 text-right ${r.m202610 > 0 ? 'text-amber-600 font-semibold' : 'text-slate-400'}">${r.m202610 || '-'}</td>
+            <td class="py-2 px-3 text-right ${r.m202611 > 0 ? 'text-blue-600 font-semibold' : 'text-slate-400'}">${r.m202611 || '-'}</td>
             <td class="py-2 px-3 text-right font-bold text-slate-900">${r.total}</td>
             <td class="py-2 px-3 text-right text-slate-500">${share}%</td>
           </tr>
@@ -1242,8 +1593,8 @@
         <tr>
           <td class="py-2.5 px-3">Total (${filtered.length} ASCs)</td>
           <td class="py-2.5 px-3">${selectedCountry === "ALL" ? "Chile + Bolivia" : selectedCountry}</td>
-          <td class="py-2.5 px-3 text-right text-amber-600">${sum202609}</td>
-          <td class="py-2.5 px-3 text-right text-blue-600">${sum202610}</td>
+          <td class="py-2.5 px-3 text-right text-amber-600">${sum202610}</td>
+          <td class="py-2.5 px-3 text-right text-blue-600">${sum202611}</td>
           <td class="py-2.5 px-3 text-right text-slate-900">${sumTotal}</td>
           <td class="py-2.5 px-3 text-right">100.0%</td>
         </tr>
@@ -1254,6 +1605,8 @@
     window.addEventListener("DOMContentLoaded", () => {
       initReceiptsCharts();
       updateAbnormalSection();
+      initTop5AbnormalServicesChart();
+      renderAbnormalServiceTable();
       updatePendingSection();
     });
   </script>
